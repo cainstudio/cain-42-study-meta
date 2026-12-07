@@ -1,0 +1,32 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 1,
+  "PASS": 0,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 1,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 0,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "meta-meta-recursive-improvement-2026-11-29",
+   "seal": "OMEGA-000000937",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_meta_offline.py",
+   "tail": "ModuleNotFoundError: No module named 'cain'",
+   "verifier_state": "unsupported",
+   "state": "UNSUPPORTED",
+   "reasons": [
+    "verifier_imports_withheld_code:cain"
+   ],
+   "seconds": 0.14
+  }
+ ]
+}
